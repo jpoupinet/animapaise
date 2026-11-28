@@ -27,11 +27,11 @@ Les termes “client” et “cliente” désignent toute personne physique ou m
 
 ## ARTICLE 2 – Tarifs et paiement
 
-Les tarifs sont disponibles sur le site [www.animapaise.fr](http://www.animapaise.fr) et exprimés en euros.
+Les tarifs sont disponibles sur le site [www.animapaise.fr](http://www.animapaise.fr) et sont exprimés en euros.
 
-Le paiement du solde est exigible le jour même de la séance, sauf accord exprès.
+Le paiement du solde est exigible en amont d’au moins 24h de la séance, sauf accord exprès.
 
-Les règlements peuvent être effectués par espèces ou virement.
+Les règlements peuvent être effectués par carte bancaire ou virement.
 
 En cas de retard de paiement, une pénalité équivalente à 10 % du montant dû par mois de retard sera appliquée, sans mise en demeure préalable.
 
@@ -41,11 +41,13 @@ Toute annulation ou modification doit être signalée par mail, SMS ou télépho
 
 Aucune prestation ne pourra être annulée pour raisons météorologiques, sauf décision d’Anim’Apaise - Sophie BOURDON.
 
-Toute prestation annulée moins de 48 h à lʼavance par le ou la client·e sans justificatif médical estdue. En cas de retard de 15 minutes ou plus, la séance ne sera pas maintenue mais restera due et payable.
+Toute prestation annulée moins de 48 h à lʼavance par le ou la client·e sans justificatif médical est due. En cas de retard de 15 minutes ou plus, la séance ne sera pas maintenue mais restera due et payable.
 
 Pour les stages et événements, un remboursement intégral est possible uniquement si lʼannulation a lieu plus de 4 semaines avant le début.
 
 En cas dʼannulation tardive sans solution de remplacement, 50 % du prix du stage sera conservé.
+
+<!-- notionvc: aaccc252-1e47-417f-bae9-6ea55804e3c8 -->
 
 ## ARTICLE 4 – Cadre des rendez-vous
 
